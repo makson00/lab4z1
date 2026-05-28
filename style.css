@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #fdfdfd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.video-uploader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 800px;
+}
+
+.video-uploader__preview {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.video-uploader__info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.video-uploader__title {
+    margin: 0;
+    font-size: 18px;
+    color: #222222;
+}
+
+.video-uploader__status {
+    margin: 0;
+    font-size: 14px;
+    color: #666666;
+}
+
+.video-uploader__progress-bar {
+    background-color: #eeeeee;
+    border-radius: 4px;
+    height: 8px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.video-uploader__progress-fill {
+    background-color: #0066cc;
+    height: 100%;
+    width: 65%;
+    border-radius: 4px;
+}
+
+.video-uploader__action-btn {
+    background-color: #0066cc;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+    flex-shrink: 0;
+}
+
+.video-uploader__action-btn:hover {
+    background-color: #004499;
+}
+
+@media (max-width: 768px) {
+    .video-uploader {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        gap: 20px;
+        max-width: 450px;
+    }
+
+    .video-uploader__preview {
+        width: 100%;
+        height: 200px;
+    }
+
+    .video-uploader__info {
+        align-items: center;
+    }
+
+    .video-uploader__progress-bar {
+        width: 90%;
+    }
+}
